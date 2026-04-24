@@ -1,18 +1,18 @@
-Daily Task Tracker (CLI Based)
+Daily Task Tracker
 
-Daily Task Tracker is a simple command-line Python project that helps you organize your daily tasks and check how productive your day has been. It is designed as a beginner-friendly mini project that focuses on core Python concepts through a practical real-world idea.
+Daily Task Tracker is a command-line Python application that helps users record daily tasks and review their completion status in a simple, interactive way. The project was built as a beginner-friendly mini project with a practical use case, while also demonstrating a clear understanding of core Python fundamentals.
 
-What this project does
+Project overview
 
-This program lets you enter tasks one by one, stop when you are finished, and then mark each task as completed or not completed. At the end, it shows your completed tasks and pending tasks in a clear format.
+The application allows users to enter tasks one by one and type `done` when they finish adding them. It then asks whether each task has been completed and separates the results into completed tasks and pending tasks. The final output is displayed in a clean, readable format that is easy to follow from the terminal.
 
-Main features
+Key highlights
 
-You can add tasks dynamically during runtime. The program checks user input carefully and accepts only yes or no when asking for task status. It also prevents empty task entries and displays the final result in a neat vertical layout.
+This project includes dynamic task entry, validation for empty inputs, and status validation that accepts only `yes` or `no`. It also presents the final task list clearly, making the program both user-friendly and suitable as a foundational CLI project.
 
-How it works
+How the program works
 
-First, the user enters tasks one at a time. When all tasks are entered, the user types `done`. After that, the program asks whether each task has been completed. Based on the answers, the tasks are separated into completed tasks and not completed tasks, and both sections are displayed clearly.
+The user starts by entering tasks individually. Once task entry is complete, the program checks the status of each task. Based on the responses, tasks are grouped into completed and not completed sections. This flow makes the program simple to use while still showing essential programming logic such as loops, conditions, and list handling.
 
 Example run
 
@@ -34,22 +34,22 @@ Not Completed Tasks:
 - Gym
 ```
 
-Tech used
+Technology used
 
-This project is built with Python. It uses loops, conditional statements, lists, and input handling to create a simple interactive CLI application.
+The project is developed in Python and is based on core programming concepts such as `for` and `while` loops, conditional statements, lists, string handling, and user input validation.
 
-Future improvements
+Learning outcome
 
-This project can be improved further by saving tasks to a file, adding completion percentage, supporting date-based tracking, and building a menu-driven interface.
+Building this project helped strengthen my understanding of problem-solving through code, input validation, control flow, and structuring a small but complete real-world program. It also gave me practical experience in writing a Python script that is both functional and easy to understand.
 
-What I learned
+Possible future enhancements
 
-This project helped me practice building logic step by step, handling user input properly, validating responses, and combining loops with conditions to make a useful mini project.
+This project can be extended by adding file storage for persistent task saving, completion percentage tracking, date-based task history, and a more structured menu-driven interface.
 
 Author
 
 Thekkekkara Vaishnavi
 
-Closing note
+Note
 
-If you find this project useful, feel free to share feedback or suggest improvements.
+Feedback and suggestions for improvement are always welcome.
